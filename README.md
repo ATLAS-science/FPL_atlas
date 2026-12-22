@@ -1,6 +1,6 @@
 # FPL Authors Atlas
 
-**Open the atlas: https://zebozebo702.github.io/FPL_atlas/**
+**Open the atlas: https://atlas-science.github.io/FPL_atlas/**
 
 A map of the people of **FPL (the International Conference on Field-Programmable Logic and Applications)**,
 the oldest conference on FPGAs and reconfigurable computing, held every year since 1991,
@@ -67,7 +67,7 @@ so that every user of dblp gets the fix.
 ## One of several conference atlases
 
 This atlas is built with the same tools and the same data format as the other conference atlases
-(for example the [IWLS Authors Atlas](https://github.com/ZeboZebo702/IWLS_ATLAS)). Every build also writes
+(for example the [IWLS Authors Atlas](https://github.com/ATLAS-science/IWLS_ATLAS)). Every build also writes
 [`docs/exchange.json`](docs/exchange.json) in the shared format described in
 [`CONFERENCE-ATLAS.md`](CONFERENCE-ATLAS.md), so that a combined atlas can follow one person
 across conferences.

@@ -4,8 +4,8 @@ id: fpl                        # short id, lower case; ids of papers start with 
 short: FPL
 name: International Conference on Field-Programmable Logic and Applications
 edition_word: conference       # "workshop" or "symposium" or "conference"
-repo: https://github.com/ZeboZebo702/FPL_atlas
-site: https://zebozebo702.github.io/FPL_atlas/
+repo: https://github.com/ATLAS-science/FPL_atlas
+site: https://atlas-science.github.io/FPL_atlas/
 intro: >-
   Every circle is a person who wrote at least one paper at FPL (the International Conference on
   Field-Programmable Logic and Applications), the oldest conference on FPGAs and reconfigurable
