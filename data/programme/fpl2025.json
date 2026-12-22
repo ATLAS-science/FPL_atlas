@@ -307,7 +307,7 @@
    ]
   },
   {
-   "title": "PhD Forum and Demo Night (posters)",
+   "title": "PhD Forum",
    "chairs": [],
    "items": [
     {
@@ -357,7 +357,13 @@
       "Xiaoke Wang {Xiaoke Wang Dblpbhjxbaaa}",
       "Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}"
      ]
-    },
+    }
+   ]
+  },
+  {
+   "title": "Demo Night",
+   "chairs": [],
+   "items": [
     {
      "kind": "poster",
      "title": "Multi-FPGA Programming Using OpenMP",

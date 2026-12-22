@@ -55,7 +55,7 @@ Bayesian Optimization for Efficient Heterogeneous MPSoC Based DNN Accelerator Ru
 Performance Estimation and Prototyping of Reconfigurable Near-Memory Computing Systems | Veronia Iskandar {Veronia Iskandar Dblpdadxichd}; Mohamed A. Abd El Ghany {Mohamed A. Abd El Ghany Dblpcchxigch}; Diana Goehringer {Diana Göhringer Dblpbdxciee}
 Hardware-Aware AutoML for Exploration of Custom FPGA Accelerators for RadioML | Felix Jentzsch {Felix Jentzsch Dblpchgxcedj}
 Towards Coarse-Grained Reconfigurable Approximate Computing with CGRAgen | Hans Jakob Damsgaard {Hans Jakob Damsgaard Dblpcigxfdhd}; Aleksandr Ometov {Aleksandr Ometov Dblpbfcxcgei}; Jari Nurmi {Jari Nurmi Dblpdgxgfcj}
-@session Demo Night (shown as posters) | Dirk Koch {Dirk Koch Dblpgaxfjjd}; Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}
+@session Demo Night | Dirk Koch {Dirk Koch Dblpgaxfjjd}; Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}
 Demonstrating NADA: A Workflow for Distributed CNN Training on FPGA Clusters | Justin Knapheide {Justin Knapheide Dblpchgxdije}; Philipp Kreowsky {Philipp Kreowsky Dblpchjxjifh}; Benno Stabernack {Benno Stabernack Dblpchxchhg}
 HashCache: High-Performance State Tracking for Resilient FPGA-Based Packet Processing | Michael Offel {Michael Offel Dblpccfxjehc}; Andreas Ley {Andreas Ley Dblpbiexidhe}; Sven Hager {Sven Hager Dblpbfcxjeic}
 FABulous Demo: Open Source FPGA on Sky130 | Myrtle Shah {Myrtle Shah Dblpddcxgfdh}; Jakob Ternes {Jakob Ternes Dblpdgaxifbd}; Dirk Koch {Dirk Koch Dblpgaxfjjd}
@@ -90,11 +90,11 @@ Exploiting On-Chip Heterogeneity of Versal Architecture for GNN Inference Accele
 Graph-OPU: A Highly Integrated FPGA-Based Overlay Processor for Graph Neural Networks | Ruiqi Chen {Ruiqi Chen Dblpbiexhahhyb}; Haoyang Zhang {Haoyang Zhang Dblpbddxhbia}; Shun Li {Shun Li Dblpbcxfaci}; Enhao Tang {Enhao Tang Dblpddgxcjcf}; Jun Yu {Jun Yu Dblpfaxfhfeyba}; Kun Wang {Kun Wang Dblpafxbjfiyf}
 Exploring Highly Quantised Neural Networks for Intrusion Detection in Automotive CAN | Shashwat Khandelwal {Shashwat Khandelwal Dblpchgxdijd}; Shanker Shreejith {Shanker Shreejith Dblpbcgxiccb}
 @session Journal track: TRETS papers | Christian Pilato {Christian Pilato Dblpcixcdaf}
-@talk Reprogrammable non-linear circuits using ReRAM for NN accelerators | Rafael de Moura; Luigi Carro {Luigi Carro Dblpcfxfcbe}
-@talk A Hardware Accelerator for the Semi-Global Matching Stereo Algorithm | John Kalomiros {John Kalomiros Dblpeecxjdcc}; John Vourvoulakis; Stavros Vologiannidis {Stavros Vologiannidis Dblpbfaxgjgc}
-@talk FDRA: A Framework for Dynamically Reconfigurable Accelerator Supporting Multi-Level Parallelism | Yunhui Qiu {Yunhui Qiu Dblpcedxfbce}; Yiqing Mao {Yiqing Mao Dblpbdfxdfhg}; Xuchen Gao {Xuchen Gao Dblpdgjxdcic}; Sichao Chen; Wenbo Yin {Wenbo Yin Dblpbgbxehai}; Lingli Wang {Lingli Wang Dblpbixgddg}
-@talk Strega: An HTTP Server for FPGAs | Fabio Maschi {Fabio Maschi Dblpcggxfhgg}; Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}
-@talk Programmable Analog System Benchmarks leading to Efficient Analog Computation Synthesis | Jennifer Hasler {Jennifer Hasler Dblpbdgxfcjd}; Cong Hao {Cong Hao Dblpbcjxcafj}
+@journal Reprogrammable non-linear circuits using ReRAM for NN accelerators | Rafael de Moura; Luigi Carro {Luigi Carro Dblpcfxfcbe}
+@journal A Hardware Accelerator for the Semi-Global Matching Stereo Algorithm | John Kalomiros {John Kalomiros Dblpeecxjdcc}; John Vourvoulakis; Stavros Vologiannidis {Stavros Vologiannidis Dblpbfaxgjgc}
+@journal FDRA: A Framework for Dynamically Reconfigurable Accelerator Supporting Multi-Level Parallelism | Yunhui Qiu {Yunhui Qiu Dblpcedxfbce}; Yiqing Mao {Yiqing Mao Dblpbdfxdfhg}; Xuchen Gao {Xuchen Gao Dblpdgjxdcic}; Sichao Chen; Wenbo Yin {Wenbo Yin Dblpbgbxehai}; Lingli Wang {Lingli Wang Dblpbixgddg}
+@journal Strega: An HTTP Server for FPGAs | Fabio Maschi {Fabio Maschi Dblpcggxfhgg}; Gustavo Alonso {Gustavo Alonso Dblpaxgustavoalonso}
+@journal Programmable Analog System Benchmarks leading to Efficient Analog Computation Synthesis | Jennifer Hasler {Jennifer Hasler Dblpbdgxfcjd}; Cong Hao {Cong Hao Dblpbcjxcafj}
 @session Poster presentations | 
 Calabash: Accelerating Attention Using a Systolic Array Chain on FPGAs | Zizhang Luo {Zizhang Luo Dblpcfjxeajd}; Liqiang Lu {Liqiang Lu Dblpcacxfjci}; Yicheng Jin {Yicheng Jin Dblpffxdgjd}; Liancheng Jia {Liancheng Jia Dblpcdfxcfjb}; Yun Liang {Yun Liang Dblpidxccgf}
 MetaML: Automating Customizable Cross-Stage Design-Flow for Deep Learning Acceleration | Zhiqiang Que {Zhiqiang Que Dblpgcxidhj}; Shuo Liu {Shuo Liu Dblpahxghhd}; Markus Rognlien {Markus Rognlien Dblpddcxfijf}; Ce Guo {Ce Guo Dblpcbxigdgyc}; José Gabriel F. Coutinho {José Gabriel F. Coutinho Dblpjaxgaea}; Wayne Luk {Wayne Luk Dblplxwayneluk}

@@ -103,7 +103,7 @@ A Framework for Intrinsic Evolvable Systems | Najdet Charaf {Najdet Charaf Dblpc
 Virtualization of Embedded Reconfigurable Systems | Cornelia Wulf {Cornelia Wulf Dblpchjxjchi}; Diana Göhringer {Diana Göhringer Dblpbdxciee}
 Acceleration of Post Quantum Digital Signature Scheme CRYSTALS-Dilithium on Reconfigurable Hardware | Donal Campbell {Donal Campbell Dblpdeaxefci}; Ciara Rafferty {Ciara Rafferty Dblpbdfxiahh}; Ayesha Khalid {Ayesha Khalid Dblpddxbafhayb}; Máire O'Neill {Máire O'Neill Dblpmxmairemcloone}
 Precise Characterizing of FPGAs in Production Systems | Bardia Babaei {Bardia Babaei Dblpcgcxaeca}; Dirk Koch {Dirk Koch Dblpgaxfjjd}
-@session Demos (shown as posters) | 
+@session Demos | 
 FPL Demo: Logic Shrinkage: A Neural Architecture Search-Based Approach to FPGA Netlist Generation | Marie Auffret {Marie Auffret Dblpdeaxefbg}; Erwei Wang {Erwei Wang Dblpccfxggga}; James J. Davis {James J. Davis Dblpbeaxceccyb}
 FPL Demo: 400G FPGA Packet Capture Based on Network Development Kit | Jakub Cabal {Jakub Cabal Dblpcbexjiaj}; Jiri Sikora {Jiri Sikora Dblpcccxhibc}; Stepán Friedl {Stepan Friedl Dblpfbxbfba}; Martin Spinler {Martin Spinler Dblpcccxhhda}; Jan Korenek {Jan Korenek Dblpbjxgea}
 FPL Demo: Hot Reconfiguration - Partial Reconfiguration without Bounds | Myrtle Shah {Myrtle Shah Dblpddcxgfdh}
@@ -111,5 +111,5 @@ FPL Demo: An FPGA-IP Prototype Chip for MEC devices | Morihiro Kuga {Morihiro Ku
 FPL Demo: Kyokko - An Aurora 64b66b compatible 100 Gbps Communication Controller | Akinobu Tomori {Akinobu Tomori Dblpcigxgjgi}; Yasunori Osana {Yasunori Osana Dblpbgxeb}
 FPL Demo: A Flexible and Scalable Quantum-Classical Interface based on FPGAs | Takefumi Miyoshi {Takefumi Miyoshi Dblpbcxdije}; Keisuke Koike {Keisuke Koike Dblpejxbahgb}; Shinichi Morisaka {Shinichi Morisaka Dblpdeaxegei}; Hidehisa Shiomi {Hidehisa Shiomi Dblpcfcxjgdi}; Kazuhisa Ogawa {Kazuhisa Ogawa Dblpcfcxjjbc}; Yutaka Tabuchi {Yutaka Tabuchi Dblpcdhxgdeg}; Makoto Negoro {Makoto Negoro Dblpfcxbdf}
 FPL Demo: SERVE: Agile Hardware Development Platform with Cloud IDE and Cloud FPGAs | Zelin Wang {Zelin Wang Dblpbgjxhdhh}; Ke Zhang {Ke Zhang Dblpcaxebfcybh}; Yisong Chang {Yisong Chang Dblpgbxbafbd}; Yanlong Yin {Yanlong Yin Dblpcdxjhij}; Yuxiao Chen {Yuxiao Chen Dblpdeaxedga}; Ran Zhao {Ran Zhao Dblpedxifdj}; Songyue Wang {Songyue Wang Dblpdeaxefdh}; Mingyu Chen {Mingyu Chen Dblpgcxfffi}; Yungang Bao {Yungang Bao Dblpaixgjdh}
-@session Industry demo (shown as posters) | 
+@session Industry demo | 
 GNU Radio Spectrum Analysis using 100G Data Offload from the RFSoC 4x2 | Marius Šiaučiulis {Marius Siauciulis Dblpdfexbjac}; Joshua Goldsmith {Joshua Goldsmith Dblpdgcxagei}; David Northcote {David Northcote Dblpccixdicf}; Sarunas Kalade {Sarunas Kalade Dblpccjxdcci}; Graham Schelle {Graham Schelle Dblpicxdfg}

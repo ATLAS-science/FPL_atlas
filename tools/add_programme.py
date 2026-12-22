@@ -16,8 +16,9 @@ with this name, or the only dblp person with this full name); a name without bra
 How the file is written:
 - every paper of the proceedings that the programme names is moved into its session (title compared
   with small differences allowed); the line from dblp is kept as it is;
-- a paper in a poster session, the PhD forum or the demo night becomes a poster;
-- what the proceedings do not have (keynotes, panels, journal-track talks, posters, PhD forum, demos)
+- a paper in a poster session or the PhD forum becomes a poster, in the demo night a demonstration, and
+  what is shown in a journal track is a journal paper (@journal);
+- what the proceedings do not have (keynotes, panels, journal papers, posters, PhD forum, demos)
   is written from the programme; a talk of a paper session that is not in the proceedings is written
   as a talk (@talk), so the paper numbers stay those of the proceedings;
 - papers of the proceedings that the programme does not name stay at the top, outside the sessions.
@@ -31,7 +32,7 @@ import re
 from atlas_lib import DATA, PROGRAMS, title_key
 
 KIND = {"paper": "@talk ", "poster": "", "keynote": "@keynote ", "invited": "@invited ", "talk": "@talk ",
-        "panel": "@panel "}
+        "panel": "@panel ", "journal": "@journal "}
 
 
 def close(a, b):
@@ -70,6 +71,8 @@ def main():
         for s in prog["sessions"]:
             out.append(f"@session {s['title'].replace('|', '/')} | {'; '.join(s['chairs'])}")
             for it in s["items"]:
+                if s["title"].startswith("Journal track") and it["kind"] in ("paper", "talk"):
+                    it["kind"] = "journal"
                 k = title_key(it["title"])
                 hit = next((i for i, kk in enumerate(keys) if i not in used and close(k, kk)), None)
                 if hit is None and it["kind"] in ("paper", "poster"):

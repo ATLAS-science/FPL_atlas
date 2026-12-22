@@ -85,7 +85,7 @@ Preallocating Resources for Distributed Memory Based FPGA Debug | Robert Hale {R
 Low-Level Loop Analysis and Pipelining of Applications Mapped to Xilinx FPGAs | Hossein Omidian {Hossein Omidian Dblpbebxjcia}; Guy G. F. Lemieux {Guy G. F. Lemieux Dblpjdxgded}
 Pyramid: Machine Learning Framework to Estimate the Optimal Timing and Resource Usage of a High-Level Synthesis Design | Hosein Mohammadi Makrani {Hosein Mohammadi Makrani Dblpcbaxgaah}; Farnoud Farahmand {Farnoud Farahmand Dblpbgfxiecj}; Hossein Sayadi {Hossein Sayadi Dblpbfhxijfi}; Sara Bondi {Sara Bondi Dblpcefxjhie}; Sai Manoj Pudukotai Dinakarrao {Sai Manoj Pudukotai Dinakarrao Dblpbchxjafi}; Houman Homayoun {Houman Homayoun Dblpgdxdabc}; Setareh Rafatirad {Setareh Rafatirad Dblpjjxhbbf}
 FPGA Accelerated FPGA Placement | Shounak Dhar {Shounak Dhar Dblpbihxicgc}; Love Singhal {Love Singhal Dblpiaxcihi}; Mahesh A. Iyer {Mahesh A. Iyer Dblphbxceij}; David Z. Pan {David Z. Pan Dblppxdavidzhigangpan}
-@session Demo Night (shown as posters) | 
+@session Demo Night | 
 Demonstration of Low Power Stream Processing Using a Variable Pipelined CGRA | Takuya Kojima {Takuya Kojima Dblpddxfdjh}; Naoki Ando {Naoki Ando Dblpcaaxchgg}; Yusuke Matsushita {Yusuke Matsushita Dblpihxdffeyb}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
 An FPGA Implementation of Real-Time Object Detection with a Thermal Camera | Masayuki Shimoda {Masayuki Shimoda Dblpcagxjbge}; Youki Sada {Youki Sada Dblpcdixbhgg}; Ryosuke Kuramochi {Ryosuke Kuramochi Dblpcfcxhhjh}; Hiroki Nakahara {Hiroki Nakahara Dblpiaxchje}
 Storing Parquet Tile by Tile: Application-Aware Storage with Deduplication | Lucas Kuhring {Lucas Kuhring Dblpceexjcah}; Zsolt István {Zsolt István Dblpfaxbahad}
