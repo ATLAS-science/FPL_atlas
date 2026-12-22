@@ -35,7 +35,9 @@ The exact numbers of the current build are in [`data/stats.json`](data/stats.jso
   conference (read on the conference sites or on their copies at https://web.archive.org/).
   The programme of each year, with its source, is in [`data/programme/`](data/programme/);
   `tools/add_programme.py` puts the papers of the proceedings into their sessions and adds what only
-  the programme has. A paper shown in a poster session, the PhD forum or the demo night counts as a poster.
+  the programme has. A paper shown in a poster session or the PhD forum counts as a poster, one of the
+  demo night as a demonstration, a journal paper presented in the journal track as a journal paper, and one of a
+  vendor session as an industry paper. Every kind is counted apart.
   A name in a programme is joined to a dblp person when one FPL author of the years around it has
   the same name, or one FPL author has the same first name and surname, or (except for common surnames)
   exactly one dblp person has the same full name. Other names are shown as printed.

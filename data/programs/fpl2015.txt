@@ -135,7 +135,7 @@ A portable open-source controller for safe Dynamic Partial Reconfiguration on Xi
 @invited The Future: Not What it Used to Be | John Watson
 @invited Gateware-defined Networking (GDN) Goes Mainstream | John Lockwood {John W. Lockwood Dblpdbxbhbe}
 @invited The Golden Age of FPGAs | Kubilay Atasu {Kubilay Atasu Dblpbbxdega}
-@session Demo Night (shown as posters) | Koen Bertels {Koen Bertels Dblpiexcbji}; Jose Nunez-Yanez {José L. Núñez-Yáñez Dblpjjxdcfi}
+@session Demo Night | Koen Bertels {Koen Bertels Dblpiexcbji}; Jose Nunez-Yanez {José L. Núñez-Yáñez Dblpjjxdcfi}
 AmBRAMs - An analysis tool, method and framework for advanced measurements and reliability assessments on modern nanoscale FPGAs | Petr Pfeifer {Petr Pfeifer Dblpbaxfeea}
 7MOPS/lemon-battery image processing demonstration with an ultra-low power reconfigurable accelerator CMA-SOTB-2 | Koichiro Masuyama {Koichiro Masuyama Dblpbgbxehdj}; Yu Fujita {Yu Fujita Dblpbfdxaggc}; Hayate Okuhara {Hayate Okuhara Dblpbgixgcjf}; Hideharu Amano {Hideharu Amano Dblpfjxbffi}
 Design and simulation tools for Embedded NOCs on FPGAs | Mohamed S. Abdelfattah {Mohamed S. Abdelfattah Dblpbcexhajf}; Andrew Bitar {Andrew Bitar Dblpbfcxficf}; Ange Yaghi {Ange Yaghi Dblpbgjxcdhc}; Vaughn Betz {Vaughn Betz Dblphgxbfda}

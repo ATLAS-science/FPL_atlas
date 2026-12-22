@@ -99,7 +99,7 @@ Acceleration of Simulation Models Through Automatic Conversion to FPGA Hardware 
 Securing FPGA Accelerators at the Electrical Level for Multi-tenant Platforms | Tuan La {Tuan La Dblpcfjxdjdf}; Kaspar Matas {Kaspar Matas Dblpcfjxdjgd}; Khoa Dang Pham {Khoa Dang Pham Dblpbdcxibea}; Dirk Koch {Dirk Koch Dblpgaxfjjd}
 Resource Elastic Database Acceleration | Kristiyan Manev {Kristiyan Manev Dblpcedxfcbc}; Dirk Koch {Dirk Koch Dblpgaxfjjd}
 Transparent Integration of a Dynamic FPGA Database Acceleration System | Kaspar Mätas {Kaspar Matas Dblpcfjxdjgd}; Dirk Koch {Dirk Koch Dblpgaxfjjd}
-@session Demo Night (shown as posters) | Dirk Koch {Dirk Koch Dblpgaxfjjd}; Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}
+@session Demo Night | Dirk Koch {Dirk Koch Dblpgaxfjjd}; Vassilis Papaefstathiou {Vassilis Papaefstathiou Dblpjbxebcb}
 Executing ARMv8 Loop Traces on Reconfigurable Accelerator via Binary Translation Framework | Nuno Paulino {Nuno Paulino Dblpbfcxjdee}; João Canas Ferreira {João Canas Ferreira Dblpfcxfhje}; João Bispo {João Bispo Dblpiaxgiac}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}
 A Self-Compilation Flow Demo on FOS - The FPGA Operating System | Khoa Dang Pham {Khoa Dang Pham Dblpbdcxibea}; Anuj Vaishnav {Anuj Vaishnav Dblpcagxjcag}; Joseph Powell {Joseph Powell Dblpcfhxdcda}; Dirk Koch {Dirk Koch Dblpgaxfjjd}
 Demo: A Closer Look at Malicious Bitstreams | Tuan La {Tuan La Dblpcfjxdjdf}; Kaspar Matas {Kaspar Matas Dblpcfjxdjgd}; Joseph Powell {Joseph Powell Dblpcfhxdcda}; Khoa Dang Pham {Khoa Dang Pham Dblpbdcxibea}; Dirk Koch {Dirk Koch Dblpgaxfjjd}

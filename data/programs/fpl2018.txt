@@ -115,7 +115,7 @@ Lightweight Secure Processor Prototype on FPGA | Yao Liu {Yao Liu Dblpgexeceyg};
 An Application-Specific Field-Programmable Tree Ensemble Architecture | Jan Kühn {Jan Kühn Dblpbfjxhbhg}; Yiannos Manoli {Yiannos Manoli Dblpccxbbff}
 Facilitating Easier Access to FPGAs in the Heterogeneous Cloud Ecosystems | Umar Ibrahim Minhas {Umar Ibrahim Minhas Dblpbeexcffc}; Roger F. Woods {Roger F. Woods Dblpwxrogerwoods}; Georgios Karakonstantis {Georgios Karakonstantis Dblpdexccib}
 Cycle-Accurate and Cycle-Reproducible Debugging of Embedded Designs Using Artificial Intelligence | Habib ul Hasan Khan {Habib ul Hasan Khan Dblpbjfxbiid}; Diana Göhringer {Diana Göhringer Dblpbdxciee}
-@session Demo Night (shown as posters) | John McAllister {John McAllister Dblpfixebce}; Ioannis Sourdis {Ioannis Sourdis Dblpbixbfa}
+@session Demo Night | John McAllister {John McAllister Dblpfixebce}; Ioannis Sourdis {Ioannis Sourdis Dblpbixbfa}
 A Demo of FPGA Aggressive Voltage Downscaling: Power and Reliability Tradeoffs | Behzad Salami {Behzad Salami Dblpjixjag}; Osman S. Ünsal {Osman S. Unsal Dblphjxbiaj}; Adrián Cristal {Adrián Cristal Dblpebxbbci}
 Digital Pre-distortion Implemented Using FPGA | Declan Byrne {Declan Byrne Dblpcbcxjbff}; Ronan Farrell {Ronan Farrell Dblpfexcfih}; Sidath Madhuwantha {Sidath Madhuwantha Dblpcdbxeheh}; Miriam Leeser {Miriam Leeser Dblplxmiriamleeser}; John Dooley {John Dooley Dblpfixbadej}
 Accelerated Wire-Speed Packet Capture at 200 Gbps | Lukas Kekely {Lukas Kekely Dblpbcbxchgc}; Martin Spinler {Martin Spinler Dblpcccxhhda}; Stepan Friedl {Stepan Friedl Dblpfbxbfba}; Jiri Sikora {Jiri Sikora Dblpcccxhibc}; Jan Korenek {Jan Korenek Dblpbjxgea}

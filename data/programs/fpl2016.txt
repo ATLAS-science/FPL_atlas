@@ -96,7 +96,7 @@ Dimensionality reduction of hyperspectral images using reconfigurable hardware |
 Packet processing on FPGA SoC with DPDK | Jan Viktorin {Jan Viktorin Dblpbcbxchjc}; Jan Korenek {Jan Korenek Dblpbjxgea}
 Towards a hardware-assisted information flow tracking ecosystem for ARM processors | Muhammad Abdul Wahab {Muhammad Abdul Wahab Dblpbigxihhc}; Pascal Cotret {Pascal Cotret Dblphgxjigb}; Mounir Nasr Allah {Mounir Nasr Allah Dblpbigxihie}; Guillaume Hiet {Guillaume Hiet Dblpbixiffi}; Vianney Lapotre {Vianney Lapotre Dblpbcfxceig}; Guy Gogniat {Guy Gogniat Dblpjgxhacj}
 Towards an all-digital antenna array transmitter | Daniel Da Costa Dinis {Daniel Da Costa Dinis Dblpdihxaffc}; Rui Fiel Cordeiro {Rui Fiel Cordeiro Dblpbfcxjajh}; Arnaldo S. R. Oliveira {Arnaldo S. R. Oliveira Dblpeixbbcfg}; José M. N. Vieira {José M. N. Vieira Dblpccxfbbb}
-@session Demo Night (shown as posters) | 
+@session Demo Night | 
 Transparent FPGA flow | Baptiste Delporte {Baptiste Delporte Dblpbhcxajfc}; Anthony Convers {Anthony Convers Dblpbigxidde}; Roberto Rigamonti {Roberto Rigamonti Dblpbhxjjij}; Alberto Dassatti {Alberto Dassatti Dblpjjxbgcg}
 A runtime reconfigurable FPGA-based microphone array for sound source localization | Bruno da Silva {Bruno da Silva Dblpjfxbbbje}; Laurent Segers {Laurent Segers Dblpbhhxhbjg}; An Braeken {An Braeken Dblpbaxdbie}; Abdellah Touhafi {Abdellah Touhafi Dblpcaxbfff}
 Demonstration of a context-switch method for heterogeneous reconfigurable systems | Arief Wicaksana {Arief Wicaksana Dblpjcxbabff}; Alban Bourge {Alban Bourge Dblpbfixibfd}; Olivier Muller {Olivier Muller Dblpiexggch}; Frédéric Rousseau {Frédéric Rousseau Dblpbexbbc}

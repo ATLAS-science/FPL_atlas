@@ -13,7 +13,7 @@ FABulous eFPGAs – Framework and Chips | Dirk Koch {Dirk Koch Dblpgaxfjjd}; Myr
 @session Keynote | Mirjana Stojilovic {Mirjana Stojilovic Dblpgixbbbfg}
 @keynote OpenFPGA: Bringing Open-source Hardware to FPGAs | Pierre-Emmanuel Gaillardon {Pierre-Emmanuel Gaillardon Dblpeixjfbd}
 @session Journal track j-A: Monotonic Functions on FPGAs + conference poster pitches | Dirk Koch {Dirk Koch Dblpgaxfjjd}
-@talk Evaluating Monotonic Functions Using Binary Search | Pierrick Joseph {Pierrick Joseph Dblpeafxjbja}; Martin Kumm {Martin Kumm Dblpehxbaff}; Florent de Dinechin {Florent de Dinechin Dblphexbcae}
+@journal Evaluating Monotonic Functions Using Binary Search | Pierrick Joseph {Pierrick Joseph Dblpeafxjbja}; Martin Kumm {Martin Kumm Dblpehxbaff}; Florent de Dinechin {Florent de Dinechin Dblphexbcae}
 @session Poster session: conference posters | 
 Accelerating Buffer Sizing for Dataflow Architectures: Control-Path-Driven Black-Box RTL Simulation in FINN | Linus Jungemann {Linus Jungemann Dblpdjixhaid}; Bjarne Wintermann {Bjarne Wintermann Dblpdjixhbjc}; Heinrich Riebler {Heinrich Riebler Dblpbeaxcdib}; Felix Jentzsch {Felix Jentzsch Dblpchgxcedj}; Christoph Berganski {Christoph Berganski Dblpcjexeibd}; Christian Plessl {Christian Plessl Dblphgxfjdi}
 PoSeRA: A Posit-Centric Open-Source FPGA Architecture for Energy Efficient Computing | M Arun; G Pradyumna; Madhav Rao {Madhav Rao Dblpbgbxddbg}
@@ -71,8 +71,8 @@ A 1-GHz RISC-V Soft-Core Processor | Riadh Ben Abdelhamid {Riadh Ben Abdelhamid 
 @session Keynote | Evangeline Young {Evangeline F. Y. Young Dblpyxefyyoung}
 @keynote Reconfigurable Intelligence in the Inference Era (FPGAs for AI & AI for FPGAs) | Alireza Kaviani {Alireza Kaviani Dblpchxeeagyc}
 @session Journal track j-B: Secure and Efficient Hardware Systems | Philippos Papaphilippou {Philippos Papaphilippou Dblpcccxbjcg}
-@talk A High-Throughput and Efficient Hardware Architecture for SPHINCS+ | Yuhao Sun; Dejian Li; Bin Wei; Bei Wang; Chenghua Wang; Yijun Cui; Weiqiang Liu
-@talk SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA platform | Simon Baissat-Chavent; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}; Cédric Killian {Cédric Killian Dblpajxjadc}
+@journal A High-Throughput and Efficient Hardware Architecture for SPHINCS+ | Yuhao Sun; Dejian Li; Bin Wei; Bei Wang; Chenghua Wang; Yijun Cui; Weiqiang Liu
+@journal SoTTEE: A SoC-Architecture Agnostic Trusted Execution Environment Leveraging Bi-Level Isolation for FPGA platform | Simon Baissat-Chavent; Lilian Bossuet {Lilian Bossuet Dblpbcxghhj}; Cédric Killian {Cédric Killian Dblpajxjadc}
 @session c-H: Design Automation, Toolchains & Frameworks 2 | Eddie Hung {Eddie Hung Dblpbgxebcf}
 FATE: FPGA-Based Frequency-Adaptive Timing-Accurate DDR PHY Emulator | Congrong Ye; Shixian Yan {Shixian Yan Dblpcchxhgec}; Yangyang Zhao {Yangyang Zhao Dblpbccxacgj}; Han Wang; Tianyue Lu {Tianyue Lu Dblpbcfxcbbc}; Mingyu Chen {Mingyu Chen Dblpgcxfffi}
 Privacy-Preserving FPGA Implementation Using Redacted Netlists | Reilly McKendrick {Reilly McKendrick Dblpddfxjaca}; Eddie Rydell {Eddie Rydell Dblpecgxffaf}; Jeffrey Goeders {Jeffrey Goeders Dblpgfxbahhd}
@@ -90,10 +90,10 @@ DGNNFlow: A Streaming Dataflow Architecture for Real-Time Edge-Based Dynamic GNN
 @session Keynote | Peter Zipf {Peter Zipf Dblpzxpeterzipf}
 @keynote A toolbox for a positronic brain: capabilities and possibilities of Altera FPGA AI Suite | Sergey Gribok {Sergey Gribok Dblpcdgxghbi}
 @session Journal track j-C: FPGA Acceleration for AI | Stefan Nikolic {Stefan Nikolic Dblpbfcxfgih}
-@talk A Flexible Framework for Layer-Parallel CNN Training on FPGA Clusters | Philipp Kreowsky {Philipp Kreowsky Dblpchjxjifh}; Justin Knapheide {Justin Knapheide Dblpchgxdije}; Benno Stabernack {Benno Stabernack Dblpchxchhg}
-@talk ARMOR: Robust and Efficient CNN-Based SAR ATR through Model-Hardware Co-Design | Sachini Wickramasinghe {Sachini Wickramasinghe Dblpdghxgjji}; Tian Ye {Tian Ye Dblpcdaxjgbh}; Cauligi Raghavendra; Viktor Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
-@talk Flexible FPGA Butterfly Engine for Accelerating Signal Processing and Machine Learning | Xueyuan Liu; Ruilin Wu {Ruilin Wu Dblpbigxajdi}; Philip Leong {Philip Heng Wai Leong Dblpfexccc}
-@talk SkipOPU: An FPGA-based Overlay Processor for Large Language Models with Dynamically Allocated Computation | Zicheng He; Anhao Zhao; Xiaoyu Shen; Chen Wu {Chen Wu Dblphixdcbd}; He Lei
+@journal A Flexible Framework for Layer-Parallel CNN Training on FPGA Clusters | Philipp Kreowsky {Philipp Kreowsky Dblpchjxjifh}; Justin Knapheide {Justin Knapheide Dblpchgxdije}; Benno Stabernack {Benno Stabernack Dblpchxchhg}
+@journal ARMOR: Robust and Efficient CNN-Based SAR ATR through Model-Hardware Co-Design | Sachini Wickramasinghe {Sachini Wickramasinghe Dblpdghxgjji}; Tian Ye {Tian Ye Dblpcdaxjgbh}; Cauligi Raghavendra; Viktor Prasanna {Viktor K. Prasanna Dblppxviktorkprasanna}
+@journal Flexible FPGA Butterfly Engine for Accelerating Signal Processing and Machine Learning | Xueyuan Liu; Ruilin Wu {Ruilin Wu Dblpbigxajdi}; Philip Leong {Philip Heng Wai Leong Dblpfexccc}
+@journal SkipOPU: An FPGA-based Overlay Processor for Large Language Models with Dynamically Allocated Computation | Zicheng He; Anhao Zhao; Xiaoyu Shen; Chen Wu {Chen Wu Dblphixdcbd}; He Lei
 @session PhD Forum posters | 
 From Isolated Solutions to Integrated Co-Design: Enabling Practical Near-Data Processing for Data Analytics | Faeze Faghih {Faeze Faghih Dblpdhgxadcc}
 Unconventional Arithmetic for Efficient AI: From MSDF Operators to RISC-V Processor Integration | Sahar Moradi Cherati {Sahar Moradi Cherati Dblpcfbxcjbh}; Leonel Sousa {Leonel Sousa Dblpsxleonelsousa}
@@ -106,7 +106,7 @@ Fine-Grained Timing Constraints for Standard-Cell eFPGA Fabrics | Hao Wang; Jeff
 From LUT-Based Multipliers to Systolic Arrays: An Automated FPGA Implementation Flow | Ruiqi Chen {Ruiqi Chen Dblpbiexhahhyb}; Xiaoke Wang {Xiaoke Wang Dblpbhjxbaaa}; Bruno da Silva {Bruno da Silva Dblpjfxbbbje}; Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}
 High-Accuracy FPGA-Based FP8 Approximate Multiplier | Ruiqi Chen {Ruiqi Chen Dblpbiexhahhyb}; Xiaoke Wang {Xiaoke Wang Dblpbhjxbaaa}; Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}; Bruno da Silva {Bruno da Silva Dblpjfxbbbje}
 Automated Holistic HW/SW Partitioning and Optimization for CPU-FPGA Acceleration | Tiago Santos {Tiago Santos Dblpehxjfjc}; João Bispo {João Bispo Dblpiaxgiac}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}
-@session Demo Night (shown as posters) | 
+@session Demo Night | 
 DynaRapid on PYNQ Video Pipeline: Compile and Run Video Filters on an FPGA in Seconds | Andrea Guerrieri {Andrea Guerrieri Dblpbjdxeedc}; John Biselx; Chris Lavin {Chris Lavin Dblpgjxjade}; Eddie Hung {Eddie Hung Dblpbgxebcf}
 Ergonomic C/C++ Source-to-Source Analysis and Transformations for HLS Using Clava | Tiago Santos {Tiago Santos Dblpehxjfjc}; João Bispo {João Bispo Dblpiaxgiac}; João M. P. Cardoso {João M. P. Cardoso Dblpgbxeccc}
 Demonstrating FPGA-on-FPGA-Based Instructions on a RISC-V Softcore through MicroPython | Philippos Papaphilippou {Philippos Papaphilippou Dblpcccxbjcg}

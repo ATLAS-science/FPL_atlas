@@ -38,13 +38,14 @@ URAM-Based Asynchronous FIFO Design for Improved Throughput and FPGA RAM Usage |
 @talk Industry talk 6 (Jane Street; title not in the programme) | Fu Yong Quah {Fu Yong Quah Dblpdgfxjedi}
 @talk Industry talk 7 (Graf Research; title not in the programme) | Whitney Batchelor {Whitney Batchelor Dblpcgixfdfi}
 @talk Bio-Inspired CODECs using Steganography | Pedro Machado
-@session PhD Forum and Demo Night (posters) | 
+@session PhD Forum | 
 Energy-Efficient DNNs on FPGAs for Edge-Cloud Computer Vision | Qaisar Farooq {Qaisar Farooq Dblpeadxiijh}; Idilio Drago {Idilio Drago Dblpaixeghg}
 Towards Accelerated Healthcare Federated System Through Heterogeneous Accelerators | Giuseppe Sorrentino {Giuseppe Sorrentino Dblpcedxehdg}; Davide Conficconi {Davide Conficconi Dblpccexbfdd}
 Using Data to Reduce Uncertainty in FPGA Routing | Andrew David Gunter {Andrew David Gunter Dblpddjxighh}; Steven J. E. Wilton {Steven J. E. Wilton Dblpwxstevenjewilton}
 Maximizing Resource Utilization for Stencil Computing | Pedro Henrique Di Francia Rosso {Pedro Henrique Di Francia Rosso Dblpdbixbdba}; Guido Araujo {Guido Araujo Dblpaxguidoaraujo}
 Reducing FPGA Placement Runtime by Clustering of Netlist Blocks | Markus Rein {Markus Rein Dblpcghxccca}; Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}
 Interconnection-Aware Resynthesis for Improving FPGA Physical Design | Xiaoke Wang {Xiaoke Wang Dblpbhjxbaaa}; Dirk Stroobandt {Dirk Stroobandt Dblpbexcejj}
+@session Demo Night | 
 Multi-FPGA Programming Using OpenMP | Pedro Henrique Di Francia Rosso {Pedro Henrique Di Francia Rosso Dblpdbixbdba}; Guido Araujo {Guido Araujo Dblpaxguidoaraujo}
 Performance Impact on Reducing Energy Consumption Applying Adaptive Stream-Based Entropy Coding on FPGA | Taku Nishikawa {Taku Nishikawa Dblpecfxfbid}; Koichi Marumo {Koichi Marumo Dblpbhexjgff}; Shinichi Yamagiwa {Shinichi Yamagiwa Dblpjexbfce}
 Analytical Buffer Sizing for Neural Network Inference Applications on FPGAs | Lukas Stasytis {Lukas Stasytis Dblpcgexjfjb}; Felix Jentzsch {Felix Jentzsch Dblpchgxcedj}; Zsolt István {Zsolt István Dblpfaxbahad}
